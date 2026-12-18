@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MorningSpark",
+    "slug": "morning-spark",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.morningspark.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#7C5CFC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#7C5CFC"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "55bcff5c-b0aa-46e8-aea2-80d736e5ccd8"
+      }
+    }
+  }
+}
